@@ -58,6 +58,8 @@ In the earlier labs the ACL filtered traffic **passing through** a router. In th
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
                          1.0.0.0 (Serial WAN)
         1.1.1.1  ●━━━━━━━━━━━━━━⚡━━━━━━━━━━━━━━●  1.1.1.2
@@ -371,6 +373,54 @@ The same `access-class 5 in` protects SSH too, so the ACL from this lab carries 
 - [ ] Named Standard ACL (edit with sequence numbers)
 - [ ] Extended ACL
 - [ ] SSH instead of Telnet with the same ACL
+
+---
+
+## 📸 Screenshots
+
+**R1 configuration**
+
+![R1 configuration](images/01-r1-configuration.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/02-r1-telnet-login.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/03-r1-telnet-login.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/04-r1-telnet-login.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/05-r1-telnet-login.png)
+
+**R1 configuration**
+
+![R1 configuration](images/06-r1-configuration.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/07-r1-telnet-login.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/08-r1-telnet-login.png)
+
+**R1 telnet login**
+
+![R1 telnet login](images/09-r1-telnet-login.png)
+
+**R1 access lists**
+
+![R1 access lists](images/10-r1-access-lists.png)
+
+**Ping**
+
+![Ping](images/11-ping.png)
 
 ---
 
